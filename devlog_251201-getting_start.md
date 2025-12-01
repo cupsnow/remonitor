@@ -1,3 +1,10 @@
+process
+====
+
+    gst-launch-1.0 ximagesrc startx=1920 starty=0 endx=$((1920+1024-1)) endy=$((0+768-1)) ! videoconvert ! autovideosink
+
+
+
 Temporary log between ChatGPT
 ====
 
